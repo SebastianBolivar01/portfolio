@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Sebastian — Software Developer</title>
+<link rel="stylesheet" href="Styles.css" />
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Crimson+Text:ital,wght@0,400;0,600;1,400&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.15.1/devicon.min.css" />
+</head>
+<body class="dark">
+
+<div class="stars" id="stars"></div>
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+<div class="sidebar-top">
+    <div class="avatar-ring">
+    <div class="avatar">🧙</div>
+    </div>
+    <h1 class="name">Sebastian</h1>
+    <button class="role-btn">Software Developer</button>
+    <button class="chronicle-btn">CHRONICLE</button>
+
+    <div class="social-grid">
+    <a href="mailto:tu@email.com" class="social-card" title="Email">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+    </a>
+    <a href="https://github.com/tu-usuario" target="_blank" class="social-card" title="GitHub">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+    </a>
+    <a href="https://linkedin.com/in/tu-usuario" target="_blank" class="social-card" title="LinkedIn">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+    </a>
+    <a href="#" class="social-card" title="Website">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+    </a>
+    </div>
+</div>
+
+<div class="arsenal">
+    <span class="section-label">ARSENAL</span>
+    <div class="tags">
+    <span class="tag">React</span>
+    <span class="tag">TypeScript</span>
+    <span class="tag">Node.js</span>
+    <span class="tag">Python</span>
+    <span class="tag">Docker</span>
+    <span class="tag">AWS</span>
+    </div>
+</div>
+
+<div class="achievements">
+    <span class="section-label">ACHIEVEMENTS</span>
+    <div class="achievement-row">
+    <span>Quests Completed</span>
+    <span class="ach-val">50+</span>
+    </div>
+    <div class="achievement-row">
+    <span>Code Commits</span>
+    <span class="ach-val">2000+</span>
+    </div>
+    <div class="achievement-row">
+    <span>Potions Brewed</span>
+    <span class="ach-val">∞</span>
+    </div>
+</div>
+</aside>
+
+<!-- TOP NAV -->
+<div class="topnav">
+<div class="lang-switch">
+    <button class="lang active" id="btn-en" onclick="setLang('en')">EN</button>
+    <button class="lang" id="btn-es" onclick="setLang('es')">ES</button>
+</div>
+<button class="theme-toggle" onclick="toggleTheme()" title="Toggle theme">☀️</button>
+</div>
+
+<!-- MAIN CONTENT -->
+<main class="content">
+
+<!-- HERO -->
+<section id="hero" class="section hero-section">
+    <div class="hero-card card">
+    <div class="system-init">
+        <span class="dot pulse"></span>
+        <span class="init-text" data-en="System initialized..." data-es="Sistema inicializado...">System initialized...</span>
+    </div>
+    <h2 class="hero-title" data-en="Hi, I'm Sebastian" data-es="Hola, soy Sebastian">Hi, I'm Sebastian</h2>
+    <p class="hero-desc"
+        data-en="A digital wanderer crafting enchanting web experiences. Specializing in full-stack development with a passion for creating clean, efficient, and beautiful applications."
+        data-es="Un viajero digital creando experiencias web encantadoras. Especializado en desarrollo full-stack con pasión por crear aplicaciones limpias, eficientes y hermosas.">
+        A digital wanderer crafting enchanting web experiences. Specializing in full-stack development with a passion for creating clean, efficient, and beautiful applications.
+    </p>
+    <div class="hero-btns">
+        <button class="btn btn-cyan" data-en="Start Journey" data-es="Iniciar Aventura" onclick="scrollToSection('about')">Start Journey</button>
+        <button class="btn btn-dark" data-en="View Projects" data-es="Ver Proyectos" onclick="scrollToSection('projects')">View Projects</button>
+        <button class="btn btn-green" data-en="Contact" data-es="Contacto" onclick="scrollToSection('contact')">Contact</button>
+    </div>
+    </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+    <div class="section-header card">
+    <h2 class="section-title" data-en="About Me" data-es="Sobre Mí">About Me</h2>
+    </div>
+    <div class="card about-card">
+    <div class="about-text">
+        <p data-en="I'm a full-stack developer with over 5 years of experience crafting web applications that users love. My journey in tech started with a curiosity about how websites work, and it evolved into a passion for building seamless, performant digital experiences."
+        data-es="Soy un desarrollador full-stack con más de 5 años de experiencia creando aplicaciones web que los usuarios adoran. Mi camino en la tecnología comenzó con curiosidad sobre cómo funcionan los sitios web, y evolucionó en una pasión por construir experiencias digitales fluidas y de alto rendimiento.">
+        I'm a full-stack developer with over 5 years of experience crafting web applications that users love. My journey in tech started with a curiosity about how websites work, and it evolved into a passion for building seamless, performant digital experiences.
+        </p>
+        <p data-en="When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, or wandering through fantasy realms (hence the aesthetic of this portfolio!)."
+        data-es="Cuando no estoy programando, me encontrarás explorando nuevas tecnologías, contribuyendo a proyectos de código abierto, o vagando por reinos de fantasía (¡de ahí la estética de este portafolio!).">
+        When I'm not coding, you'll find me exploring new technologies, contributing to open-source projects, or wandering through fantasy realms (hence the aesthetic of this portfolio!).
+        </p>
+        <p data-en="My approach combines technical expertise with creative problem-solving to deliver solutions that are both functional and delightful."
+        data-es="Mi enfoque combina experiencia técnica con resolución creativa de problemas para entregar soluciones que son funcionales y deliciosas.">
+        My approach combines technical expertise with creative problem-solving to deliver solutions that are both functional and delightful.
+        </p>
+    </div>
+    <div class="about-meta">
+        <div class="meta-card">
+        <span class="meta-label" data-en="LOCATION" data-es="UBICACIÓN">LOCATION</span>
+        <span class="meta-val">San Francisco, CA</span>
+        </div>
+        <div class="meta-card">
+        <span class="meta-label" data-en="EXPERIENCE" data-es="EXPERIENCIA">EXPERIENCE</span>
+        <span class="meta-val" data-en="5+ Years" data-es="5+ Años">5+ Years</span>
+        </div>
+        <div class="meta-card">
+        <span class="meta-label">STATUS</span>
+        <span class="meta-val status-available">
+            <span class="dot green"></span>
+            <span data-en="Available" data-es="Disponible">Available</span>
+        </span>
+        </div>
+    </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="section">
+    <div class="section-header card">
+    <h2 class="section-title" data-en="Skills & Powers" data-es="Habilidades y Poderes">Skills & Powers</h2>
+    </div>
+    <div class="skills-grid">
+    <div class="skill-card card"><i class="devicon-react-original colored skill-icon"></i><span>React</span></div>
+    <div class="skill-card card"><i class="devicon-typescript-plain colored skill-icon"></i><span>TypeScript</span></div>
+    <div class="skill-card card"><i class="devicon-nodejs-plain colored skill-icon"></i><span>Node.js</span></div>
+    <div class="skill-card card"><i class="devicon-python-plain colored skill-icon"></i><span>Python</span></div>
+    <div class="skill-card card"><i class="devicon-docker-plain colored skill-icon"></i><span>Docker</span></div>
+    <div class="skill-card card"><i class="devicon-amazonwebservices-original colored skill-icon"></i><span>AWS</span></div>
+    <div class="skill-card card"><i class="devicon-mongodb-plain colored skill-icon"></i><span>MongoDB</span></div>
+    <div class="skill-card card"><i class="devicon-graphql-plain colored skill-icon"></i><span>GraphQL</span></div>
+    <div class="skill-card card"><i class="devicon-git-plain colored skill-icon"></i><span>Git</span></div>
+    <div class="skill-card card"><i class="devicon-nextjs-original skill-icon"></i><span>Next.js</span></div>
+    <div class="skill-card card"><i class="devicon-tailwindcss-plain colored skill-icon"></i><span>Tailwind</span></div>
+    <div class="skill-card card"><i class="devicon-firebase-plain colored skill-icon"></i><span>Firebase</span></div>
+    </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="section">
+    <div class="section-header card">
+    <h2 class="section-title" data-en="Quest Log" data-es="Registro de Misiones">Quest Log</h2>
+    </div>
+    <div class="projects-grid">
+
+    <div class="project-card card">
+        <div class="project-img">
+        <span class="project-icon">🗡️</span>
+        <div class="stars-rating">⭐⭐⭐⭐⭐</div>
+        </div>
+        <div class="project-body">
+        <h3 class="project-title" data-en="E-Commerce Platform" data-es="Plataforma E-Commerce">E-Commerce Platform</h3>
+        <p class="project-desc" data-en="Full-stack online marketplace with real-time inventory management and payment processing." data-es="Marketplace online full-stack con gestión de inventario en tiempo real y procesamiento de pagos.">Full-stack online marketplace with real-time inventory management and payment processing.</p>
+        <div class="project-tags">
+            <span class="tag sm">React</span><span class="tag sm">Node.js</span><span class="tag sm">MongoDB</span><span class="tag sm">Stripe</span>
+        </div>
+        <div class="project-btns">
+            <a href="#" target="_blank" class="btn btn-cyan sm" data-en="Play" data-es="Ver">Play</a>
+            <a href="#" target="_blank" class="btn btn-dark sm" data-en="Code" data-es="Código">Code</a>
+        </div>
+        </div>
+    </div>
+
+    <div class="project-card card">
+        <div class="project-img">
+        <span class="project-icon">⚔️</span>
+        <div class="stars-rating">⭐⭐⭐⭐⭐</div>
+        </div>
+        <div class="project-body">
+        <h3 class="project-title" data-en="Task Manager Pro" data-es="Gestor de Tareas Pro">Task Manager Pro</h3>
+        <p class="project-desc" data-en="Collaborative project management tool with drag-and-drop interface and team features." data-es="Herramienta de gestión de proyectos colaborativa con interfaz drag-and-drop y funcionalidades de equipo.">Collaborative project management tool with drag-and-drop interface and team features.</p>
+        <div class="project-tags">
+            <span class="tag sm">TypeScript</span><span class="tag sm">React</span><span class="tag sm">Firebase</span>
+        </div>
+        <div class="project-btns">
+            <a href="#" target="_blank" class="btn btn-cyan sm" data-en="Play" data-es="Ver">Play</a>
+            <a href="#" target="_blank" class="btn btn-dark sm" data-en="Code" data-es="Código">Code</a>
+        </div>
+        </div>
+    </div>
+
+    <div class="project-card card">
+        <div class="project-img">
+        <span class="project-icon">🌙</span>
+        <div class="stars-rating">⭐⭐⭐</div>
+        </div>
+        <div class="project-body">
+        <h3 class="project-title" data-en="Weather Dashboard" data-es="Panel de Clima">Weather Dashboard</h3>
+        <p class="project-desc" data-en="Real-time weather tracking app with interactive maps and forecasting analytics." data-es="App de seguimiento climático en tiempo real con mapas interactivos y análisis de predicción.">Real-time weather tracking app with interactive maps and forecasting analytics.</p>
+        <div class="project-tags">
+            <span class="tag sm">React</span><span class="tag sm">API</span><span class="tag sm">Charts</span>
+        </div>
+        <div class="project-btns">
+            <a href="#" target="_blank" class="btn btn-cyan sm" data-en="Play" data-es="Ver">Play</a>
+            <a href="#" target="_blank" class="btn btn-dark sm" data-en="Code" data-es="Código">Code</a>
+        </div>
+        </div>
+    </div>
+
+    <div class="project-card card">
+        <div class="project-img">
+        <span class="project-icon">⚔️</span>
+        <div class="stars-rating">⭐⭐⭐⭐</div>
+        </div>
+        <div class="project-body">
+        <h3 class="project-title" data-en="Blog Engine" data-es="Motor de Blog">Blog Engine</h3>
+        <p class="project-desc" data-en="Modern blogging platform with markdown support and SEO optimization." data-es="Plataforma de blogging moderna con soporte de markdown y optimización SEO.">Modern blogging platform with markdown support and SEO optimization.</p>
+        <div class="project-tags">
+            <span class="tag sm">Next.js</span><span class="tag sm">MDX</span><span class="tag sm">Vercel</span>
+        </div>
+        <div class="project-btns">
+            <a href="#" target="_blank" class="btn btn-cyan sm" data-en="Play" data-es="Ver">Play</a>
+            <a href="#" target="_blank" class="btn btn-dark sm" data-en="Code" data-es="Código">Code</a>
+        </div>
+        </div>
+    </div>
+
+    <div class="project-card card">
+        <div class="project-img">
+        <span class="project-icon">🗡️</span>
+        <div class="stars-rating">⭐⭐⭐⭐⭐</div>
+        </div>
+        <div class="project-body">
+        <h3 class="project-title" data-en="Portfolio Builder" data-es="Creador de Portafolio">Portfolio Builder</h3>
+        <p class="project-desc" data-en="No-code tool for developers to create stunning portfolio websites quickly." data-es="Herramienta sin código para que los desarrolladores creen sitios de portafolio impresionantes rápidamente.">No-code tool for developers to create stunning portfolio websites quickly.</p>
+        <div class="project-tags">
+            <span class="tag sm">React</span><span class="tag sm">Tailwind</span><span class="tag sm">Drag-Drop</span>
+        </div>
+        <div class="project-btns">
+            <a href="#" target="_blank" class="btn btn-cyan sm" data-en="Play" data-es="Ver">Play</a>
+            <a href="#" target="_blank" class="btn btn-dark sm" data-en="Code" data-es="Código">Code</a>
+        </div>
+        </div>
+    </div>
+
+    <div class="project-card card">
+        <div class="project-img">
+        <span class="project-icon">⚔️</span>
+        <div class="stars-rating">⭐⭐⭐⭐</div>
+        </div>
+        <div class="project-body">
+        <h3 class="project-title" data-en="Chat Application" data-es="Aplicación de Chat">Chat Application</h3>
+        <p class="project-desc" data-en="Real-time messaging app with WebSocket support and end-to-end encryption." data-es="App de mensajería en tiempo real con soporte WebSocket y cifrado de extremo a extremo.">Real-time messaging app with WebSocket support and end-to-end encryption.</p>
+        <div class="project-tags">
+            <span class="tag sm">Socket.io</span><span class="tag sm">Node.js</span><span class="tag sm">React</span>
+        </div>
+        <div class="project-btns">
+            <a href="#" target="_blank" class="btn btn-cyan sm" data-en="Play" data-es="Ver">Play</a>
+            <a href="#" target="_blank" class="btn btn-dark sm" data-en="Code" data-es="Código">Code</a>
+        </div>
+        </div>
+    </div>
+
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+    <div class="section-header card">
+    <h2 class="section-title" data-en="Contact" data-es="Contacto">Contact</h2>
+    </div>
+    <div class="card contact-card">
+    <div class="contact-star">✨</div>
+    <h3 class="contact-title" data-en="Ready for a New Quest?" data-es="¿Listo para una Nueva Misión?">Ready for a New Quest?</h3>
+    <p class="contact-desc"
+        data-en="Let's embark on a journey to create something magical together. Drop me a message and let's build the future!"
+        data-es="Embarquémonos en un viaje para crear algo mágico juntos. ¡Envíame un mensaje y construyamos el futuro!">
+        Let's embark on a journey to create something magical together. Drop me a message and let's build the future!
+    </p>
+    <div class="contact-btns">
+        <a href="mailto:tu@email.com" class="btn btn-cyan" data-en="Send Message" data-es="Enviar Mensaje">Send Message</a>
+        <a href="cv.pdf" download class="btn btn-dark" data-en="Download CV" data-es="Descargar CV">Download CV</a>
+    </div>
+    <div class="contact-social">
+        <a href="mailto:tu@email.com" class="social-icon-btn" title="Email">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 7 10-7"/></svg>
+        </a>
+        <a href="https://github.com/tu-usuario" target="_blank" class="social-icon-btn" title="GitHub">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/tu-usuario" target="_blank" class="social-icon-btn" title="LinkedIn">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+    </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <span>© 2026 Sebastian. All rights reserved.</span>
+    <span>Made with ✨ and magic</span>
+</footer>
+
+</main>
+
+<button class="help-btn" title="Help">?</button>
+
+<script>
+// ── Stars ──
+const starsEl = document.getElementById('stars');
+for (let i = 0; i < 150; i++) {
+    const star = document.createElement('div');
+    star.classList.add('star');
+    star.style.left = Math.random() * 100 + '%';
+    star.style.top  = Math.random() * 100 + '%';
+    const size = Math.random() * 2.5 + 0.5;
+    star.style.width  = size + 'px';
+    star.style.height = size + 'px';
+    star.style.animationDelay    = Math.random() * 4 + 's';
+    star.style.animationDuration = (Math.random() * 3 + 2) + 's';
+    starsEl.appendChild(star);
+}
+
+// ── Theme ──
+function toggleTheme() {
+    document.body.classList.toggle('light');
+}
+
+// ── Language ──
+let currentLang = 'en';
+function setLang(lang) {
+    currentLang = lang;
+    document.querySelectorAll('[data-en]').forEach(el => {
+    el.textContent = el.getAttribute('data-' + lang);
+    });
+    document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+    document.getElementById('btn-es').classList.toggle('active', lang === 'es');
+}
+
+// ── Smooth scroll ──
+function scrollToSection(id) {
+    const el = document.getElementById(id);
+    if (el) el.scrollIntoView({ behavior: 'smooth' });
+}
+</script>
+
+</body>
+</html>
